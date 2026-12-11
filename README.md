@@ -118,7 +118,22 @@ The project includes the following visualizations:
 | Correlation Heatmap | Explore numerical correlations |
 
 > **Note:** Add your actual generated chart screenshots to the `screenshots` folder and link them here.
+### 📸 Visualization Gallery
 
+#### 1. Top 10 YouTube Channels by Subscribers
+![Top Channels](screenshots/top channels.png)
+
+#### 2. Top 10 YouTube Channels by Views
+![Top Views](screenshots/top views.png)
+
+#### 3. YouTube Channels by Category
+![Category Analysis](screenshots/category analysis.png)
+
+#### 4. Subscribers vs Video Views
+![Subscribers vs Views](screenshots/subscriber vs views.png)
+
+#### 5. Correlation Heatmap
+![Correlation Heatmap](screenshots/correlation heatmap.png)
 <!-- Uncomment these image links after uploading your screenshots.
 
 ### Top 10 Channels by Subscribers
