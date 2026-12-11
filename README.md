@@ -117,7 +117,7 @@ The project includes the following visualizations:
 | Country-wise Distribution | Understand geographical distribution |
 | Correlation Heatmap | Explore numerical correlations |
 
-> **Note:** Add your actual generated chart screenshots to the `screenshots` folder and link them here.
+
 ### 📸 Visualization Gallery
 
 #### 1. Top 10 YouTube Channels by Subscribers
