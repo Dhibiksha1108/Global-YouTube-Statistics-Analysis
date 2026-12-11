@@ -26,6 +26,12 @@ This project explores the **Global YouTube Statistics 2023** dataset using Pytho
 
 The project demonstrates practical applications of data cleaning, exploratory data analysis, statistical operations and visualization techniques.
 
+## 🚀 Open in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1_u4iRGdD9o1M4RK0q_wkGrWqH8dbY1T7?usp=sharing)
+
+Click the badge to explore and run the project in Google Colab.
+
 ## 🎯 Project Objectives
 
 - Analyze global YouTube channel statistics.
